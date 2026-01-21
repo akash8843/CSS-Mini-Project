@@ -1,72 +1,64 @@
 📸 CSS Mini Project – Camera Menu
 
-A simple and clean Camera Menu UI built using HTML & CSS.
-This project focuses on layout design, sidebar navigation, and visual styling using pure CSS.
+This is a small CSS practice project where I tried to build a camera-style menu layout using only HTML and CSS.
+I made this project while learning CSS to improve my layout and design skills.
 
 🔗 Live Demo
 
-👉 Live Preview:
-https://akash8843.github.io/CSS-Mini-Project/
+👉 https://akash8843.github.io/CSS-Mini-Project/
 
-🛠️ Tech Stack
+🛠 Technologies Used
 
-HTML5
+🧱 HTML
 
-CSS3
+🎨 CSS
 
-✨ Features
+📖 About the Project
 
-📷 Camera-themed UI design
+The main goal of this project was to practice:
 
-📂 Sidebar navigation menu
+📂 sidebar menu design
 
-🎨 Clean and minimal layout
+🖼 background image usage
 
-💡 Beginner-friendly CSS project
+📐 basic positioning and alignment in CSS
 
-🚀 Fully responsive (basic level)
+The UI is inspired by a camera menu interface and focuses more on layout and styling.
 
-📂 Project Structure
-CSS-Mini-Project/
-│
-├── index.html     # Main HTML file
-├── style.css      # Styling with CSS
-└── photo.jpg      # Background / UI image
+📁 Project Files
+CSS-Mini-Project
+├── index.html
+├── style.css
+└── photo.jpg
 
-📸 Preview
+📘 What I Learned
 
-Camera Menu Interface with sidebar navigation and modern styling.
+📌 how to create a sidebar menu using CSS
 
-🎯 Learning Outcomes
+🖼 working with background images
 
-Improved CSS layout skills
+📐 better understanding of CSS positioning
 
-Working with background images
+🗂 organizing a small project properly
 
-Sidebar menu design
-
-CSS positioning & alignment
-
-Project structuring for GitHub
-
-📌 How to Use
+▶ How to Run
 
 Clone the repository
 
 git clone https://github.com/akash8843/CSS-Mini-Project.git
 
 
-Open index.html in your browser
+Open index.html in any browser
 
-Explore and customize the design 🚀
+Done ✅
 
 👨‍💻 Author
 
 Akash Shukla
+🔗 GitHub: https://github.com/akash8843
 
-GitHub: akash8843
+📝 Note
 
-⭐ Feedback
-
-If you like this project, don’t forget to star ⭐ the repository
+This is a beginner-level project made for learning purposes.
+I’ll keep improving my CSS skills and update projects like this as I learn more.this project, don’t forget to star ⭐ the repository
 Suggestions and improvements are always welcome!ills and update projects like this in the future.
