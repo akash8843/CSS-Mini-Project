@@ -1,67 +1,72 @@
 📸 CSS Mini Project – Camera Menu
 
-This is a small CSS practice project where I tried to build a camera-style menu layout using only HTML and CSS.
-I made this project while learning CSS to improve my layout and design skills.
+A simple and clean Camera Menu UI built using HTML & CSS.
+This project focuses on layout design, sidebar navigation, and visual styling using pure CSS.
 
 🔗 Live Demo
 
-👉 https://akash8843.github.io/CSS-Mini-Project/
+👉 Live Preview:
+https://akash8843.github.io/CSS-Mini-Project/
 
-🛠 Technologies Used
+🛠️ Tech Stack
 
-HTML
+HTML5
 
-CSS
+CSS3
 
-📖 About the Project
+✨ Features
 
-The main goal of this project was to practice:
+📷 Camera-themed UI design
 
-sidebar menu design
+📂 Sidebar navigation menu
 
-background image usage
+🎨 Clean and minimal layout
 
-basic positioning and alignment in CSS
+💡 Beginner-friendly CSS project
 
-The UI is inspired by a camera menu interface and focuses mainly on layout and styling.
+🚀 Fully responsive (basic level)
 
-🖼 Screenshot
+📂 Project Structure
+CSS-Mini-Project/
+│
+├── index.html     # Main HTML file
+├── style.css      # Styling with CSS
+└── photo.jpg      # Background / UI image
 
-Simple camera-style menu layout built using HTML & CSS.
+📸 Preview
 
-📁 Project Files
-CSS-Mini-Project
-├── index.html
-├── style.css
-├── photo.jpg
-└── screenshot.png
+Camera Menu Interface with sidebar navigation and modern styling.
 
-📘 What I Learned
+🎯 Learning Outcomes
 
-creating a sidebar menu using CSS
+Improved CSS layout skills
 
-working with background images
+Working with background images
 
-better understanding of CSS positioning
+Sidebar menu design
 
-organizing a small project properly
+CSS positioning & alignment
 
-▶ How to Run
+Project structuring for GitHub
+
+📌 How to Use
 
 Clone the repository
 
 git clone https://github.com/akash8843/CSS-Mini-Project.git
 
 
-Open index.html in any browser
+Open index.html in your browser
+
+Explore and customize the design 🚀
 
 👨‍💻 Author
 
 Akash Shukla
-🔗 GitHub: https://github.com/akash8843
 
-📝 Note
+GitHub: akash8843
 
-This is a beginner-level project made for learning purposes.
-I’ll keep improving my CSS skills and update projects like this in the future. beginner-level project made for learning purposes.
-I’ll keep improving my CSS skills and update projects like this in the future.
+⭐ Feedback
+
+If you like this project, don’t forget to star ⭐ the repository
+Suggestions and improvements are always welcome!ills and update projects like this in the future.
